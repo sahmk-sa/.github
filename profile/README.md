@@ -1,6 +1,6 @@
 # SAHMK | سهمك
 
-AI-powered Saudi market intelligence infrastructure.
+Saudi market data infrastructure for developers, financial institutions, and enterprises.
 
 SAHMK provides licensed Saudi stock market data, real-time APIs, financial intelligence, and developer tools for applications, platforms, and enterprise workflows.
 
